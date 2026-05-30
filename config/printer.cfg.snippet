@@ -1,0 +1,27 @@
+# printer.cfg 片段 — 接入 4axiz 所需的最小配置
+# 将以下内容合并到你的 printer.cfg（FlyOS 路径：/usr/share/printer_data/config/）
+
+# ---- include（顺序建议） ----
+# [include laser_calibrate.cfg]
+# [include macros_home.cfg]
+# [include tools.cfg]
+
+# ---- 运动学 ----
+# [printer]
+# kinematics: cartesian_multiz
+# max_velocity: 300
+# max_accel: 500
+# max_z_velocity: 20
+# max_z_accel: 50
+
+# ---- PB3 激光测头（XY 校准 + Z 触发；PB4 仅 G28 上限） ----
+# [probe]
+# pin: ^mcu_d5:PB3
+# x_offset: 0
+# y_offset: 0
+# z_offset: 0
+# speed: 7.5
+# samples: 1
+# sample_retract_dist: 2
+
+# laser_calibrate.cfg 内已有 [laser_probe] 段，无需重复

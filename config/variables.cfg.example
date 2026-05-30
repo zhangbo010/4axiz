@@ -1,0 +1,25 @@
+# variables.cfg — 校准数据持久化（每台机器不同，勿提交真实值）
+# 由 [save_variables] 自动读写；首次校准前可复制本文件为 variables.cfg
+#
+# ref_*     : T0 基准（十字中心 XY + Z 触发高度）
+# tool_x_n  : Tn 相对 T0 的 X 校正（含 n×66mm 物理间距）
+# tool_y_n  : Tn 相对 T0 的 Y 校正
+# tool_z_n  : Tn 相对 T0 的 Z 校正
+
+[Variables]
+ref_x = 0
+ref_y = 0
+ref_z = 0
+ref_z_touch = 0
+tool_x_0 = 0
+tool_x_1 = 0
+tool_x_2 = 0
+tool_x_3 = 0
+tool_y_0 = 0
+tool_y_1 = 0
+tool_y_2 = 0
+tool_y_3 = 0
+tool_z_0 = 0
+tool_z_1 = 0
+tool_z_2 = 0
+tool_z_3 = 0

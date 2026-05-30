@@ -1,0 +1,10 @@
+# 机器专属校准数据（每台打印机不同）
+config/variables.cfg
+variables.cfg
+
+# 备份与临时文件
+*.bak
+*.bak_*
+*.t0_ok
+__pycache__/
+*.pyc
